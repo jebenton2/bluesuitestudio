@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# generated demo / test output
+demo_faces/
+demo_equirect.jpg
+out_batch/
+*.tmp
